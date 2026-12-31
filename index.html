@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="css/style.css" type="text/css" rel="stylesheet" />
+</head>
+<body>
+    <section class="task-form-section">
+    <h2>Add a New Task</h2>
+        <form id="todo-form">
+            <label for="task-title">Task Title:</label>
+            <input type="text" id="task-title" name="title" placeholder="Enter task title..." required>
+
+            <label for="due-date">Due Date:</label>
+            <input type="date" id="due-date" name="dueDate" required>
+
+            <label for="priority">Priority:</label>
+            <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+            </select>
+
+            <button type="submit">Add Task</button>
+        </form>
+    </section>
+
+    <section class="filter-section">
+        <h2>Filter Tasks</h2>
+        <div class="filter-buttons">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="active">Active</button>
+            <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+    </section>
+
+    <section class="task-list-section">
+        <h2>Tasks</h2>
+        <ul class="task-list">
+            <!-- Task 1 (Completed) -->
+            <li class="task-item completed">
+                <input type="checkbox" checked>
+                <span class="task-title">Complete Web Engineering Assignment</span>
+                <span class="priority-badge high">High</span>
+                <span class="due-date">2027-01-05</span>
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </li>
+
+            <!-- Task 2 -->
+            <li class="task-item">
+                <input type="checkbox">
+                <span class="task-title">Buy groceries for the week</span>
+                <span class="priority-badge medium">Medium</span>
+                <span class="due-date">2027-01-03</span>
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </li>
+
+            <!-- Task 3 (Completed) -->
+            <li class="task-item completed">
+                <input type="checkbox" checked>
+                <span class="task-title">Read Chapter 4 of NLP book</span>
+                <span class="priority-badge low">Low</span>
+                <span class="due-date">2027-01-02</span>
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </li>
+
+            <!-- Task 4 -->
+            <li class="task-item">
+                <input type="checkbox">
+                <span class="task-title">Push project code to GitHub</span>
+                <span class="priority-badge high">High</span>
+                <span class="due-date">2027-01-04</span>
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </li>
+
+            <!-- Task 5 -->
+            <li class="task-item">
+                <input type="checkbox">
+                <span class="task-title">Call brother to discuss weekend plan</span>
+                <span class="priority-badge low">Low</span>
+                <span class="due-date">2027-01-06</span>
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </li>
+        </ul>
+    </section>
+</body>
+</html>
